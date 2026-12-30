@@ -1,0 +1,133 @@
+{
+  "name": "Series Dashboard",
+  "version": "v1.0",
+  "author": "Lunarix-1, Claude",
+  "target": "System-Wide",
+  "manifest_version": 9,
+  "description": "Console-style dashboard look: full-screen game art, rounded tiles, accent colour focus borders and dark menus. Unofficial fan theme.",
+  "inject": {
+    "shared.css": [
+      "bigpicture"
+    ],
+    "menus.css": [
+      "bigpicture",
+      "bigpictureoverlay"
+    ]
+  },
+  "patches": {
+    "Accent colour": {
+      "default": "Green",
+      "type": "dropdown",
+      "values": {
+        "Green": {
+          "--sd-accent": [
+            "#107c10",
+            "bigpicture",
+            "bigpictureoverlay"
+          ],
+          "--sd-accent-bright": [
+            "#4cc24c",
+            "bigpicture",
+            "bigpictureoverlay"
+          ]
+        },
+        "Blue": {
+          "--sd-accent": [
+            "#0f62b8",
+            "bigpicture",
+            "bigpictureoverlay"
+          ],
+          "--sd-accent-bright": [
+            "#5aa9f5",
+            "bigpicture",
+            "bigpictureoverlay"
+          ]
+        },
+        "Purple": {
+          "--sd-accent": [
+            "#6b3fb5",
+            "bigpicture",
+            "bigpictureoverlay"
+          ],
+          "--sd-accent-bright": [
+            "#b08cf0",
+            "bigpicture",
+            "bigpictureoverlay"
+          ]
+        },
+        "Red": {
+          "--sd-accent": [
+            "#b3261e",
+            "bigpicture",
+            "bigpictureoverlay"
+          ],
+          "--sd-accent-bright": [
+            "#f2766e",
+            "bigpicture",
+            "bigpictureoverlay"
+          ]
+        },
+        "Orange": {
+          "--sd-accent": [
+            "#b34a00",
+            "bigpicture",
+            "bigpictureoverlay"
+          ],
+          "--sd-accent-bright": [
+            "#ff9a4d",
+            "bigpicture",
+            "bigpictureoverlay"
+          ]
+        },
+        "Pink": {
+          "--sd-accent": [
+            "#b02a72",
+            "bigpicture",
+            "bigpictureoverlay"
+          ],
+          "--sd-accent-bright": [
+            "#f58cc0",
+            "bigpicture",
+            "bigpictureoverlay"
+          ]
+        },
+        "White": {
+          "--sd-accent": [
+            "#5f6468",
+            "bigpicture",
+            "bigpictureoverlay"
+          ],
+          "--sd-accent-bright": [
+            "#ffffff",
+            "bigpicture",
+            "bigpictureoverlay"
+          ]
+        }
+      }
+    },
+    "Profile picture on the left": {
+      "default": "Yes",
+      "type": "checkbox",
+      "values": {
+        "No": {},
+        "Yes": {
+          "profile_left.css": [
+            "bigpicture"
+          ]
+        }
+      }
+    },
+    "Hide Recent Games label": {
+      "default": "Yes",
+      "type": "checkbox",
+      "values": {
+        "No": {},
+        "Yes": {
+          "hide_label.css": [
+            "bigpicture"
+          ]
+        }
+      }
+    }
+  }
+}

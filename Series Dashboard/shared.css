@@ -1,0 +1,144 @@
+/* Series Dashboard: colours, home, library, header, footer, settings */
+:root {
+  --sd-bg: #101112;
+  --sd-panel: #1d1f21;
+  --sd-raised: #2c2f32;
+  --sd-radius: 8px;
+}
+
+/* ---------- Page background ---------- */
+.gamepadui_BasicHome_3LYP1.gamepadui_OpaqueBackground_b084m {
+  background: linear-gradient(160deg, #26292c 0%, #16181a 45%, var(--sd-bg) 100%) !important;
+}
+
+/* ---------- Home: full-screen game art behind the tiles ---------- */
+.gamepadhomerecentgames_RecentGamesBackgroundImage_3Mp8R {
+  filter: none !important;
+  opacity: 1 !important;
+}
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt,
+.gamepadhomerecentgames_RecentGamesBackgroundImages_30D-8 {
+  -webkit-mask-image: linear-gradient(#000 0%, #000 55%, #0000 100%) !important;
+}
+.gamepadhomerecentgames_RecentGamesBackgroundContainer_QNkOt::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, #000000b0 0%, #00000040 55%, #00000000 100%),
+    linear-gradient(0deg, #101112 0%, #10111200 60%);
+}
+
+/* ---------- Game tiles ---------- */
+.BasicUI .appportrait_LibraryItemBox_WYgDg {
+  border-radius: var(--sd-radius);
+  filter: none;
+  box-shadow: 0 4px 12px #00000066;
+}
+.BasicUI .appportrait_LibraryItemBox_WYgDg .libraryassetimage_Container_1R9r2,
+.BasicUI .appportrait_LibraryItemBox_WYgDg .libraryassetimage_Image_24_Au {
+  border-radius: var(--sd-radius);
+}
+/* No shine sweep across the focused tile */
+.BasicUI .appportrait_LibraryItemBox_WYgDg:after,
+.appportrait_LibraryItemBoxShine_MyNb5 {
+  display: none !important;
+}
+/* Solid accent border on the focused tile */
+.BasicUI .appportrait_LibraryItemBox_WYgDg.Focusable:focus {
+  outline: 3px solid var(--sd-accent-bright) !important;
+  outline-offset: 3px !important;
+  animation: none !important;
+}
+/* Keep the other tiles fully visible */
+.gpfocus ~ .basicgamecarousel_BasicGameCarouselItem_3YYQ9 {
+  opacity: 1;
+}
+.basicgamecarousel_FeaturedSeparator_1qOWM {
+  visibility: hidden;
+}
+.basicgamecarousel_Play_12eKc .basicgamecarousel_ActionIcon_25Qbo,
+.basicgamecarousel_SubMessage_1BtXg.basicgamecarousel_FriendsInGame_3z5U1 {
+  color: var(--sd-accent-bright);
+}
+
+/* ---------- Focus ring everywhere else ---------- */
+.focusring_FocusRing_1IZrQ {
+  outline: 3px solid var(--sd-accent-bright) !important;
+  outline-offset: 2px !important;
+  border-radius: 6px;
+  animation: none !important;
+}
+
+/* ---------- Tabs ---------- */
+.gamepadtabbedpage_Tab_3eEbS {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b,
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b:hover {
+  color: #fff;
+  background-color: var(--sd-accent);
+}
+.gamepadtabbedpage_Tab_3eEbS.gpfocus {
+  color: #111;
+  background-color: #fff;
+}
+
+/* ---------- Header and footer ---------- */
+.header_Header_1E_SL:before {
+  backdrop-filter: none;
+  background: linear-gradient(#000000b0, #00000000);
+}
+.header_HeaderItem_2HnVd.gpfocus,
+.header_HeaderItem_2HnVd.gpfocuswithin {
+  color: #fff;
+  background: var(--sd-accent);
+}
+.footer_BasicFooter_3T1iF,
+.footer_BasicFooter_3T1iF.footer_Opaque_2PZqi {
+  backdrop-filter: none;
+  background-color: #101112f0;
+  border-top: 0;
+}
+
+/* ---------- Play button ---------- */
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_PlayButton_3ydig {
+  background: var(--sd-accent) !important;
+  border-radius: 6px;
+}
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_PlayButton_3ydig.gpfocus {
+  outline: 3px solid #fff !important;
+  outline-offset: 2px;
+}
+
+/* ---------- Settings, toggles and buttons ---------- */
+.gamepadpagedsettings_PagedSettingsDialog_PageListColumn_2EZ3o {
+  background: var(--sd-panel);
+}
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r {
+  margin: 0 8px;
+  border-radius: 6px;
+  border-inline-start: 0;
+}
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gamepadpagedsettings_Active_22LLB {
+  background: var(--sd-raised);
+}
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r:focus {
+  background: var(--sd-accent);
+  border-inline-start: 0;
+}
+.gamepaddialog_ToggleRail_2JtC3:before {
+  background: var(--sd-accent);
+}
+button.gamepaddialog_Button_1kn70.DialogButton {
+  border-radius: 6px !important;
+}
+.gamepadcontextmenu_contextMenu_x13bN {
+  background: var(--sd-panel);
+  border-radius: var(--sd-radius);
+}

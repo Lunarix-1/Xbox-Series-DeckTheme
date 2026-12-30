@@ -1,0 +1,51 @@
+/* Series Dashboard: Steam menu and Quick Access menu */
+:root { --sd-panel: #1d1f21; }
+
+.mainmenu_Menu_23IDi {
+  background-color: var(--sd-panel);
+  border-radius: 0 12px 12px 0;
+}
+.mainmenu_ItemOuter_1BbM8 {
+  padding: 0 8px;
+  box-sizing: border-box;
+}
+.mainmenu_Item_2w9Tp {
+  border-radius: 8px;
+  padding-left: 16px;
+}
+.mainmenu_Item_2w9Tp.gpfocus,
+.mainmenu_Item_2w9Tp.mainmenu_Active_10bq5,
+.mainmenu_Menu_23IDi:not(.mainmenu_VR_1ABsh) .mainmenu_Item_2w9Tp.mainmenu_Active_10bq5:focus {
+  transform: none;
+  animation: none;
+}
+.mainmenu_Item_2w9Tp.gpfocus {
+  background: var(--sd-accent);
+}
+.mainmenu_Item_2w9Tp .mainmenu_ActiveDot_1uLVH {
+  left: 3px;
+  background: var(--sd-accent-bright);
+}
+
+.quickaccessmenu_Title_34nl5,
+.quickaccessmenu_QuickAccessMenu_V0cr-,
+.header_Header_1E_SL.header_InQuickAccess_2mRo5 {
+  background: var(--sd-panel);
+}
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu {
+  color: #fff;
+  background-color: var(--sd-accent);
+  animation: none;
+}
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu.gpfocus {
+  color: #111;
+  background: #fff;
+}
+.gamepaddialog_ToggleRail_2JtC3:before {
+  background: var(--sd-accent);
+}
+.focusring_FocusRing_1IZrQ {
+  outline: 3px solid var(--sd-accent-bright) !important;
+  border-radius: 6px;
+  animation: none !important;
+}
